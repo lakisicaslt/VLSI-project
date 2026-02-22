@@ -1,0 +1,73 @@
+# ══════════════════════════════════════════════════════════════
+#  FPGA-16 CPU — .gitignore
+# ══════════════════════════════════════════════════════════════
+
+# ┌─ Quartus / Intel FPGA Synthesis ───────────────────────────
+db/
+incremental_db/
+hc_output/
+output_files/
+simulation/
+*.qpf
+*.qdf
+*.qsf
+*.sdc
+*.jdi
+*.pin
+*.sof
+*.pof
+*.eqn
+*.rpt
+*.htm
+*.summary
+*.smsg
+*.echo
+*.txt
+*.chg
+smart.log
+
+# ┌─ ModelSim / QuestaSim Simulation ─────────────────────────
+work/
+transcript
+*.wlf
+*.vstf
+*.ucdb
+vlog_compile.log
+optimized_design/
+
+# ┌─ Icarus Verilog ──────────────────────────────────────────
+*.vvp
+*.vcd
+*.lxt
+*.lxt2
+*.fst
+
+# ┌─ OS & Editor ─────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+._*
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Vim / Emacs
+*~
+*.swp
+*.swo
+\#*\#
+.#*
+
+# ┌─ Build artifacts ─────────────────────────────────────────
+*.o
+*.log
+*.bak
+*.orig
